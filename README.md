@@ -1,4 +1,4 @@
-# soundproc-labs
+# sound-processing-study
 
 Sound synthesis and audio processing experiments with plugdata (Pure Data).
 
